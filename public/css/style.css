@@ -1,0 +1,483 @@
+/* Default Light Mode */
+body {
+    background: #ffffff;
+    color: rgb(0, 0, 0);
+    overflow-x: hidden;
+    
+}
+
+/* Dark Mode */
+body.dark-mode {
+    background: #0d0d0d;
+    color: #e0e0e0;
+}
+
+/* Cards */
+body.dark-mode .card-title{
+    color: white !important;
+}
+
+body.dark-mode .card-text{
+    color: #d1d5db !important;
+}
+
+
+/* Navbar already dark hai so no change */
+
+
+/* =========================
+   PAGE HEADING
+========================= */
+
+.page-title{
+    text-align: center;
+    font-size: 3rem;
+    font-weight: bold;
+    margin-top: 40px;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.page-title::after{
+    content: '';
+    width: 120px;
+    height: 4px;
+    background: #2563eb;
+    position: absolute;
+    left: 50%;
+    bottom: -15px;
+    transform: translateX(-50%);
+    border-radius: 10px;
+}
+
+
+/* =========================
+CARD DESIGN
+========================= */
+
+.card{
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    border-radius: 22px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    color: rgb(0, 0, 0);
+}
+
+.card:hover{
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.45);
+}
+
+
+/* =========================
+CARD IMAGE
+========================= */
+
+.card img{
+    height: 260px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card:hover img{
+    transform: scale(1.08);
+}
+
+
+/* =========================
+CARD BODY
+========================= */
+
+.card-body{
+    padding: 22px;
+}
+
+.card-title{
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.card-text{
+    color: #000000;
+    line-height: 1.6;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn-primary{
+    background: linear-gradient(45deg,rgb(38, 102, 240),#3b82f6);
+    border: none;
+    border-radius: 30px;
+    padding: 10px 22px;
+    font-weight: bold;
+    transition: 0.3s;
+    color: black;
+}
+
+.btn-primary:hover{
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(38,102,240,0.4);
+}
+
+
+/* =========================
+CONTAINER SPACING
+========================= */
+
+.container{
+    padding-bottom: 60px;
+}
+
+
+/* =========================
+SCROLLBAR
+========================= */
+
+::-webkit-scrollbar{
+    width: 10px;
+}
+
+::-webkit-scrollbar-track{
+    background: #111827;
+}
+
+::-webkit-scrollbar-thumb{
+    background: #2563eb;
+    border-radius: 20px;
+}
+
+
+.navbar-brand img {
+    border-radius: 50%;
+}
+
+.navbar-brand img:hover {
+    transform: scale(1.4);
+    transition: 0.3s;
+}
+
+.hero-section {
+  height: 100vh;   /* full screen */
+    background: url('/images/hero.png') center/cover no-repeat;
+    position: relative;
+}
+
+/* Dark overlay (premium look) */
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.travel-box {
+    transition: 0.3s;
+}
+
+.travel-box:hover {
+    transform: translateY(-5px);
+}
+
+.timeline {
+    position: relative;
+    margin-left: 20px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 0;
+    width: 4px;
+    height: 100%;
+    background: #0d6efd;
+    z-index: 0;   /* 👈 line neeche */
+}
+
+.timeline-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.timeline-icon {
+    position: relative;
+    z-index: 1;   /* 👈 icon upar */
+    width: 40px;
+    height: 40px;
+    background: white;
+    border: 3px solid #0d6efd;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+    font-size: 18px;
+}
+
+body.dark-mode .timeline-icon {
+    background: #1a1a1a;
+    color: #ff9800;
+    border: 2px solid #ff9800;
+}
+
+.timeline-content {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    width: 100%;
+}
+body.dark-mode .timeline-content {
+    background: #1a1a1a;
+    color: #eee;
+}
+
+
+
+.footer {
+    background: #111;
+    color: #eee;
+}
+
+.footer-link:hover {
+    color: #0d6efd;;
+}
+.footer-link {
+    color: #bbb;
+}
+
+/* =========================
+   COMPACT NAVBAR
+========================= */
+
+.navbar-custom{
+    background: #000;
+    
+    min-height: 60px;      /* 👈 height control */
+
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+/* container */
+
+.navbar-custom .container{
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+/* logo image */
+
+.navbar-brand img{
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+}
+
+/* logo text */
+
+.navbar-brand{
+    font-size: 1.4rem;
+    font-weight: bold;
+
+    padding: 0;   /* 👈 important */
+    margin: 0;
+}
+
+/* nav links */
+
+.navbar-custom .nav-link{
+    color: white;
+
+    padding-top: 6px;
+    padding-bottom: 6px;
+
+    font-size: 1rem;
+}
+
+/* hover */
+
+.navbar-custom .nav-link:hover{
+    color: #2563eb;
+}
+/* Active link (optional 🔥) */
+.navbar-custom .nav-link.active {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* Logo text bold */
+.navbar-custom .navbar-brand span {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+
+iframe {
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+
+
+.desc-text {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+
+.desc-box {
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.desc-box.expanded {
+    max-height: none !important;
+}
+
+.slider-img{
+    height: 500px;
+    width: 100%;
+    object-fit: contain;
+    background-color: #111;
+    border-radius: 12px;
+}
+
+.carousel{
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.modal img{
+    max-height: 85vh;
+    object-fit: contain;
+}
+
+
+@media(max-width:768px){
+
+    .page-title{
+        font-size: 2.2rem;
+    }
+
+    .card img{
+        height: 220px;
+    }
+
+}
+
+
+
+
+/* =========================
+   DARK MODE GOLD THEME
+========================= */
+
+body.dark-mode{
+
+    --accent:#d47337;
+}
+
+/* Buttons */
+
+body.dark-mode .btn-primary{
+    background: linear-gradient(
+        45deg,
+        var(--accent),
+        rgb(212, 115, 55)
+    ) !important;
+
+    color:black !important;
+}
+
+body.dark-mode .btn-primary:hover{
+    box-shadow:
+    0 12px 25px rgba(212,115,55,.45) !important;
+}
+
+/* =========================
+SCROLLBAR
+========================= */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111827;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#2563eb; /* Light Mode */
+    border-radius:20px;
+}
+
+
+/* DARK MODE */
+
+body.dark-mode::-webkit-scrollbar-track{
+    background:#111;
+}
+
+body.dark-mode::-webkit-scrollbar-thumb{
+    background:#d47337 !important;
+}
+/* Navbar */
+
+body.dark-mode .navbar-custom .nav-link:hover,
+body.dark-mode .navbar-custom .nav-link.active{
+    color: var(--accent) !important;
+}
+
+/* Timeline */
+
+body.dark-mode .timeline::before{
+    background: var(--accent) !important;
+}
+
+body.dark-mode .timeline-icon{
+    border-color: var(--accent) !important;
+    color: var(--accent) !important;
+}
+
+/* Page title line */
+
+body.dark-mode .page-title::after{
+    background: var(--accent) !important;
+}
+
+/* Footer */
+
+body.dark-mode .footer-link:hover{
+    color: var(--accent) !important;
+}
+
+/* Card hover */
+
+body.dark-mode .card:hover{
+    box-shadow:
+    0 20px 45px rgba(212,175,55,.18);
+}
+/*.footer-link:hover {
+    text-decoration: underline;
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}*/
