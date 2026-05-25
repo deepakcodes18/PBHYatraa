@@ -327,6 +327,19 @@ body.dark-mode .timeline-content {
 }
 
 
+
+.navbar-toggler {
+    border: 1px solid white;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+.navbar-toggler:hover {
+    box-shadow: 0 0 10px rgba(255,255,255,0.6);
+}
+
 iframe {
     border-radius: 15px;
     box-shadow: 0 5px 20px rgba(0,0,0,0.3);
@@ -472,6 +485,19 @@ body.dark-mode .footer-link:hover{
 body.dark-mode .card:hover{
     box-shadow:
     0 20px 45px rgba(212,175,55,.18);
+}
+
+/* Dark mode */
+body.dark-mode #readBtn{
+    background-color: transparent;
+    color: #d47338;
+    border: 2px solid #d47338;
+}
+
+/* Hover */
+body.dark-mode #readBtn:hover{
+    background-color: #d47338;
+    color: black;
 }
 /*.footer-link:hover {
     text-decoration: underline;
